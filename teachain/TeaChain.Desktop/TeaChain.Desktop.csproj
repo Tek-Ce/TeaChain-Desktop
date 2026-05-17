@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>TeaChain.Desktop</RootNamespace>
+    <AssemblyName>TeaChain</AssemblyName>
+    <ApplicationIcon>Assets\teachain.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Authors>InnoSpatium Co.</Authors>
+    <Company>InnoSpatium Co.</Company>
+    <Product>TeaChain</Product>
+    <Description>Farm business intelligence platform for Kenyan tea smallholders</Description>
+    <Copyright>© 2026 InnoSpatium Co. All rights reserved.</Copyright>
+    <LangVersion>9.0</LangVersion>
+    <Platforms>x86;x64;AnyCPU</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- CefSharp — Chromium Embedded Framework for WPF -->
+    <!-- Works on Windows 7 SP1+ / Windows 8.1 / Windows 10/11 -->
+    <PackageReference Include="CefSharp.Wpf" Version="126.2.180" />
+
+    <!-- JSON parsing (System.Text.Json is not on .NET Framework, use Newtonsoft) -->
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Assets\teachain.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

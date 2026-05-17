@@ -1,0 +1,19 @@
+<Application x:Class="TeaChain.Desktop.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml"
+             Exit="Application_Exit">
+    <Application.Resources>
+        <!-- TeaChain brand colours -->
+        <Color x:Key="TeaGreen">#2D6A4F</Color>
+        <Color x:Key="TeaGreenLight">#52B788</Color>
+        <Color x:Key="TeaGreenDark">#1B4332</Color>
+        <Color x:Key="TeaBg">#F0F4F0</Color>
+        <Color x:Key="TeaWhite">#FFFFFF</Color>
+
+        <SolidColorBrush x:Key="TeaGreenBrush" Color="{StaticResource TeaGreen}" />
+        <SolidColorBrush x:Key="TeaGreenLightBrush" Color="{StaticResource TeaGreenLight}" />
+        <SolidColorBrush x:Key="TeaGreenDarkBrush" Color="{StaticResource TeaGreenDark}" />
+        <SolidColorBrush x:Key="TeaBgBrush" Color="{StaticResource TeaBg}" />
+    </Application.Resources>
+</Application>

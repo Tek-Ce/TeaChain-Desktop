@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TeaChain.Desktop": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "TEACHAIN_DEV": "1"
+      }
+    }
+  }
+}

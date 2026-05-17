@@ -1,0 +1,33 @@
+# .NET build output
+TeaChain.Desktop/bin/
+TeaChain.Desktop/obj/
+
+# PyInstaller output
+dist/
+build/
+*.spec
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+
+# Desktop runtime data
+teachain.db
+teachain.db-journal
+teachain.db-wal
+
+# Environment
+.env
+.env.local
+
+# Release builds
+release/
+
+# VS user files
+.vs/
+*.user
+*.suo
